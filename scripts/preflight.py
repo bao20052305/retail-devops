@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def main() -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     errors: list[str] = []
     text = (ROOT / "databricks.yml").read_text(encoding="utf-8")
     m = re.search(r"^\s*host:\s*(\S+)", text, re.MULTILINE)

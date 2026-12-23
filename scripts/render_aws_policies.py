@@ -21,6 +21,9 @@ OUT = SRC / "out"
 
 
 def main() -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser()
     p.add_argument("--account-id", required=True)
     p.add_argument("--region", required=True)
