@@ -59,7 +59,7 @@ Trên AWS, lớp sử dụng vùng **US East (N. Virginia)** (`us-east-1`), OIDC
   - Tối đa 5 task chạy đồng thời.
   - Có **quota sử dụng theo ngày**. Khi hết quota, compute tạm dừng đến hết ngày.
   - Lịch chạy job mặc định ở trạng thái **Paused**. Các workflow triển khai được xếp hàng để tránh chạy đồng thời.
-
+get install --
 ## Bước 0. Cài công cụ trên máy
 
 > Ví dụ dưới đây dùng **Windows + PowerShell**. Với macOS/Linux, lệnh tương ứng ghi trong ngoặc.
@@ -69,7 +69,7 @@ Trên AWS, lớp sử dụng vùng **US East (N. Virginia)** (`us-east-1`), OIDC
 Mở **PowerShell** và chạy:
 
 ```powershell
-winget install --id Git.Git -e
+winid Git.Git -e
 winget install --id Python.Python.3.11 -e
 winget install --id Databricks.DatabricksCLI -e
 ```
